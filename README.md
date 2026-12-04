@@ -10,9 +10,23 @@ Open to Forward Deployed Engineer and senior AI engineering roles · Remote, USA
 
 ---
 
-#### 🆕 New: [Ops Analytics Agent](https://github.com/vamsialladev/hotel-ops-analytics-agent) (stage 8) and [MCP Tools + RBAC](https://github.com/vamsialladev/hotel-tools-mcp) (stage 7)
+#### 🧭 [The whole engagement in 60 seconds](https://vamsialla.com/start-here.html)
 
-- **Ops Analytics:** managers ask the bookings database in plain English and always see the SQL; a guard keeps it read-only and personal data manager-only. **98%** execution accuracy (dev, 3 runs; 95% held out), **100%** of unsafe requests refused, and a daily anomaly check that caught **5 of 5** planted anomalies on two synthetic years. [Case study](https://vamsialla.com/projects/hotel-ops-analytics-agent.html) · [Code](https://github.com/vamsialladev/hotel-ops-analytics-agent)
+One independent, simulated engagement for a fictional hotel group with synthetic data: fifteen stages, from research before the first meeting to an AI strategy for the board. Twelve have a live demo. Built AI-assisted (Claude Code) under my direction; demo videos are AI-narrated.
+
+#### 🆕 Newest: stages 9–13
+
+- **Loyalty Support Modernization (stage 9):** support built three ways (legacy, improved, AI-assisted), measured on final ledger accuracy. Answer caching doesn't fit (0 of 910 look-alike pairs share a correct answer); prompt caching cut cost per case by **26.0%** with the same quality. Live demo on mock AI. [Case study](https://vamsialla.com/projects/loyalty-safe-ai-caching.html) · [Code](https://github.com/vamsialladev/loyalty-support-modernization)
+- **Points-Posting Incident Investigator (stage 10):** a read-only AI investigator tested on 23 sealed incidents. The model found the root cause in 46 of 69 runs against the rules' 15 of 23, short of the pre-registered 10-point gain, so the rules diagnose first and a person approves every replay. [Case study](https://vamsialla.com/projects/points-posting-investigator.html) · [Results Explorer](https://points-posting-explorer.streamlit.app) · [Code](https://github.com/vamsialladev/points-posting-investigator)
+- **Support Draft Serving (stage 11):** self-host or API, decided by measurement. Templates plus the API gave the same quality (78 of 80, no false approvals) at $0.00056 per case against $0.00177; the self-hosted model failed its quality rule on two GPUs. [Case study](https://vamsialla.com/projects/support-draft-serving.html) · [Code](https://github.com/vamsialladev/stage11-draft-serving-public)
+- **AI Platform (stage 12):** one gateway for every app's model calls, and a gated, reversible way to change models. The first real change (Claude Haiku 4.5 to 5.5) was rejected at the gate. [Case study](https://vamsialla.com/projects/ai-platform.html) · [Code](https://github.com/vamsialladev/stage12-ai-platform-public)
+- **AI Strategy & Operating Model (stage 13):** a one-year strategy for the executive committee; 57 results from earlier stages sit in a registry, and a check fails any number without a source. [Case study](https://vamsialla.com/projects/ai-strategy.html) · [Documents](https://github.com/vamsialladev/stage13-ai-strategy-public)
+
+#### Stages PS, 0, 6, 7 and 8
+
+- **Account Research Agent (pre-sales):** a cited brief for a first client meeting from public web pages; every quote re-checked on its page. [Case study](https://vamsialla.com/projects/fde-account-research-agent.html) · [Code](https://github.com/vamsialladev/fde-account-research-agent)
+- **Resort Activities Concierge (stage 6):** answers from the real schedule and policies with citations; a booking request only after the guest says yes, and staff approve it. **100%** of 183 dev checks, 96% held out (43/45). [Case study](https://vamsialla.com/projects/resort-activities-concierge.html) · [Code](https://github.com/vamsialladev/resort-activities-concierge)
+- **Ops Analytics:** managers ask the bookings database in plain English and always see the SQL; a guard keeps it read-only and personal data manager-only. **99%** execution accuracy (dev, 3 runs, 167/168; 100% held out, 27/27), **100%** of unsafe requests refused, and a daily anomaly check that caught **5 of 5** planted anomalies on two synthetic years. [Case study](https://vamsialla.com/projects/hotel-ops-analytics-agent.html) · [Code](https://github.com/vamsialladev/hotel-ops-analytics-agent)
 - **MCP Tools + RBAC:** the hotel group's tools for Claude Desktop or Claude Code; the role decides which tools exist, other hotel groups' data looks like it isn't there, every call is in a hash-chained audit log. **99/99** labelled checks, **18/18** held out. [Case study](https://vamsialla.com/projects/hotel-tools-mcp.html) · [Code](https://github.com/vamsialladev/hotel-tools-mcp)
 - **Discovery & Scoping (stage 0):** the stakeholder sessions, four-check test, SOW and pricing that came before the code. [Case study](https://vamsialla.com/projects/hotel-ai-discovery.html) · [Pack](https://github.com/vamsialladev/hotel-ai-discovery)
 
@@ -74,7 +88,7 @@ A simulated client engagement with synthetic hotel documents. Front-desk staff a
 [Live demo](https://hotel-ops-assistant.streamlit.app) · [2-minute video](https://vamsialla.com/projects/hotel-ops-assistant.html#demo) · [Case study](https://vamsialla.com/projects/hotel-ops-assistant.html) · [Code](https://github.com/vamsialladev/hotel-ops-assistant)
 
 #### 🔨 Next
-Stages 0–5, 7 and 8 are published. Next: outside testers for the held-out sets and a second labeler before any AI-judge score counts.
+Every stage, PS and 0–13, is published, twelve with a live demo. Open: Stage 12's live gate waits for an independent safety set, and outside testers and a second labeler come before any AI-judge score counts.
 
 #### 🧰 Tools I work with
 Python · Claude API (tool use) · Pydantic · RAG (BM25 + embeddings) · Evaluation (LLM-as-judge, Cohen's kappa, Wilson intervals) · Streamlit · pytest · Playwright · GitHub Actions · Docker
