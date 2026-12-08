@@ -12,10 +12,11 @@ Open to Forward Deployed Engineer and senior AI engineering roles · Remote, USA
 
 #### 🧭 [The whole engagement in 60 seconds](https://vamsialla.com/start-here.html)
 
-One independent, simulated engagement for a fictional hotel group with synthetic data: fifteen stages, from research before the first meeting to an AI strategy for the board. Twelve have a live demo. Built AI-assisted (Claude Code) under my direction; demo videos are AI-narrated.
+One independent, simulated engagement for a fictional hotel group with synthetic data: sixteen stages, from research before the first meeting to an AI strategy for the board and a shared knowledge platform. Thirteen have a live demo. Built AI-assisted (Claude Code) under my direction; demo videos are AI-narrated.
 
-#### 🆕 Newest: stages 9–13
+#### 🆕 Newest: stages 9–13 and 16
 
+- **AI Data and Knowledge Platform (stage 16):** one search service for every AI app at the hotel group: it serves only what the caller may read and only the current version, with personal data removed before indexing. On 40 sealed questions scored once, recall@5 **0.879** against 0.697 for a naive index, with no permission leaks and no stale versions; search p95 714.5 ms, at the cost of one retrieval miss. [Case study](https://vamsialla.com/projects/knowledge-platform.html) · [Results Explorer](https://stage16-knowledge-explorer.streamlit.app) · [Code](https://github.com/vamsialladev/stage16-knowledge-platform)
 - **Loyalty Support Modernization (stage 9):** support built three ways (legacy, improved, AI-assisted), measured on final ledger accuracy. Answer caching doesn't fit (0 of 910 look-alike pairs share a correct answer); prompt caching cut cost per case by **26.0%** with the same quality. Live demo on mock AI. [Case study](https://vamsialla.com/projects/loyalty-safe-ai-caching.html) · [Code](https://github.com/vamsialladev/loyalty-support-modernization)
 - **Points-Posting Incident Investigator (stage 10):** a read-only AI investigator tested on 23 sealed incidents. The model found the root cause in 46 of 69 runs against the rules' 15 of 23, short of the pre-registered 10-point gain, so the rules diagnose first and a person approves every replay. [Case study](https://vamsialla.com/projects/points-posting-investigator.html) · [Results Explorer](https://points-posting-explorer.streamlit.app) · [Code](https://github.com/vamsialladev/points-posting-investigator)
 - **Support Draft Serving (stage 11):** self-host or API, decided by measurement. Templates plus the API gave the same quality (78 of 80, no false approvals) at $0.00056 per case against $0.00177; the self-hosted model failed its quality rule on two GPUs. [Case study](https://vamsialla.com/projects/support-draft-serving.html) · [Code](https://github.com/vamsialladev/stage11-draft-serving-public)
@@ -88,7 +89,7 @@ A simulated client engagement with synthetic hotel documents. Front-desk staff a
 [Live demo](https://hotel-ops-assistant.streamlit.app) · [2-minute video](https://vamsialla.com/projects/hotel-ops-assistant.html#demo) · [Case study](https://vamsialla.com/projects/hotel-ops-assistant.html) · [Code](https://github.com/vamsialladev/hotel-ops-assistant)
 
 #### 🔨 Next
-Every stage, PS and 0–13, is published, twelve with a live demo. Open: Stage 12's live gate waits for an independent safety set, and outside testers and a second labeler come before any AI-judge score counts.
+Stages PS, 0–13 and 16 are published, thirteen with a live demo. Open: Stage 12's live gate waits for an independent safety set, and outside testers and a second labeler come before any AI-judge score counts.
 
 #### 🧰 Tools I work with
 Python · Claude API (tool use) · Pydantic · RAG (BM25 + embeddings) · Evaluation (LLM-as-judge, Cohen's kappa, Wilson intervals) · Streamlit · pytest · Playwright · GitHub Actions · Docker
