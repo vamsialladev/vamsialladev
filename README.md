@@ -35,7 +35,7 @@ One independent, simulated engagement for a fictional hotel group with synthetic
 
 Both live apps hardened for production and handed over with a [client handoff package](https://github.com/vamsialladev/hotel-ai-handoff). Simulated client engagement, synthetic data.
 
-- **Fixed what the evals found, measured before → after** (held-out cases written before each fix): assistant held-out answers **67% → 85%** (Spanish questions, emergencies; new cases 62% → 100%), agent wrong-hotel replies **0/6 → 6/6**; assistant answer accuracy 98% → **100%**
+- **Fixed what the evals found, measured before → after** (held-out cases written before each fix): assistant's 13 held-out questions **67% → 85%** (Spanish subset 3/9 → 9/9; 8 new cases on Spanish and emergencies 62% → 100%), agent wrong-property emails **0/6 → 6/6**; assistant answer accuracy 98% → **100%**
 - **Production basics:** Postgres request log with **personal data redacted before storage** and 30-day retention, staff role next to an open demo mode, kill switch, timeouts with retries, p95 and cost **budgets gated in CI**, owner Operations page, `docker compose up`
 - **Monitoring:** a daily GitHub Action that tells a sleeping free app from a broken one
 - **Handoff:** architecture, decision index, 8 runbooks, SLOs, staff and admin guides, readiness checklist, 30/60/90-day plan
